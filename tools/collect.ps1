@@ -11,7 +11,7 @@ $now = Get-Date
 $stamp = $now.ToString('yyyy-MM-dd')
 $overview = GetJson '/api/overview'
 $queue = GetJson '/api/admin/queue'
-$devices = (GetJson '/api/admin/devices?size=100').items
+$devices = (GetJson '/api/devices?size=100').items
 $health = (curl.exe -s -o NUL -w '%{http_code}' 'https://chuanpiao.ltd/gta6/health')
 
 # 问题清单
