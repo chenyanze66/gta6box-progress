@@ -1,0 +1,111 @@
+﻿{
+    "time":  "2026-12-08T17:19:08.0148331+08:00",
+    "health":  "200",
+    "latest":  "2026.12.08.0523",
+    "client_latest":  "2026.12.08.0523",
+    "devices":  7,
+    "updated":  2,
+    "pending":  5,
+    "coverage":  28.6,
+    "app_running":  4,
+    "failures":  [
+
+                 ],
+    "queue_owner":  "dev_102ca7e172",
+    "queue":  [
+                  {
+                      "id":  "dev_102ca7e172",
+                      "ver":  "2026.12.07.0808",
+                      "position":  0
+                  },
+                  {
+                      "id":  "dev_a8972211d3",
+                      "ver":  "2026.12.08.0645",
+                      "position":  1
+                  }
+              ],
+    "deviceList":  [
+                       {
+                           "id":  "dev_102ca7e172",
+                           "host":  "张文瑀",
+                           "gpu":  "AMD Radeon RX 7800 XT · 16368MB 显存 · 2560x1440@240Hz",
+                           "ram_mb":  32424,
+                           "payload":  null,
+                           "client":  "2026.12.08.0523",
+                           "app":  true,
+                           "age":  2
+                       },
+                       {
+                           "id":  "dev_1e8e882407",
+                           "host":  "华",
+                           "gpu":  "NVIDIA GeForce RTX 4060 · 8188MB 显存 · 2560x1440@180Hz",
+                           "ram_mb":  16223,
+                           "payload":  null,
+                           "client":  "2026.12.08.0523",
+                           "app":  true,
+                           "age":  4
+                       },
+                       {
+                           "id":  "dev_a8972211d3",
+                           "host":  "USER-20260729JX",
+                           "gpu":  "NVIDIA GeForce RTX 5070 · 12227MB 显存 · 1920x1080@240Hz",
+                           "ram_mb":  31861,
+                           "payload":  null,
+                           "client":  "2026.12.08.0523",
+                           "app":  true,
+                           "age":  20
+                       },
+                       {
+                           "id":  "dev_c14904d689",
+                           "host":  "DESKTOP-MU3VSSM",
+                           "gpu":  "NVIDIA GeForce RTX 4060 Laptop GPU · 8188MB 显存 · 1920x1080@300Hz",
+                           "ram_mb":  15556,
+                           "payload":  null,
+                           "client":  "2026.12.08.0523",
+                           "app":  true,
+                           "age":  36
+                       },
+                       {
+                           "id":  "dev_22694b40cf",
+                           "host":  "FC-20231125WHWK",
+                           "gpu":  "NVIDIA GeForce RTX 4060 Ti · 8188MB 显存 · 1920x1080@280Hz",
+                           "ram_mb":  32577,
+                           "payload":  null,
+                           "client":  "2026.12.07.0808",
+                           "app":  false,
+                           "age":  76328
+                       },
+                       {
+                           "id":  "dev_f26f0b9adb",
+                           "host":  "WIN-9LHGRBEED95",
+                           "gpu":  "NVIDIA GeForce RTX 3050 · 8192MB 显存 · 2560x1080@165Hz",
+                           "ram_mb":  16197,
+                           "payload":  null,
+                           "client":  "2026.12.07.0213",
+                           "app":  false,
+                           "age":  77481
+                       },
+                       {
+                           "id":  "dev_ac2dc16ac0",
+                           "host":  "DESKTOP-CMT01NM",
+                           "gpu":  "NVIDIA GeForce GTX 1650 Ti · 4096MB 显存 · 1920x1080@300Hz",
+                           "ram_mb":  8028,
+                           "payload":  null,
+                           "client":  "2026.12.07.0213",
+                           "app":  false,
+                           "age":  139771
+                       }
+                   ],
+    "issues":  [
+                   "版本落后：dev_102ca7e172  → 2026.12.08.0523",
+                   "版本落后：dev_1e8e882407  → 2026.12.08.0523",
+                   "版本落后：dev_a8972211d3  → 2026.12.08.0523",
+                   "版本落后：dev_c14904d689  → 2026.12.08.0523",
+                   "离线 21.2 小时：dev_22694b40cf (FC-20231125WHWK)",
+                   "版本落后：dev_22694b40cf  → 2026.12.08.0523",
+                   "离线 21.5 小时：dev_f26f0b9adb (WIN-9LHGRBEED95)",
+                   "版本落后：dev_f26f0b9adb  → 2026.12.08.0523",
+                   "离线 38.8 小时：dev_ac2dc16ac0 (DESKTOP-CMT01NM)",
+                   "版本落后：dev_ac2dc16ac0  → 2026.12.08.0523"
+               ]
+}
