@@ -1,0 +1,105 @@
+﻿{
+    "time":  "2026-12-09T14:19:10.5318862+08:00",
+    "health":  "200",
+    "latest":  "2026.12.09.1247",
+    "client_latest":  "2026.12.09.1247",
+    "devices":  7,
+    "updated":  1,
+    "pending":  6,
+    "coverage":  14.3,
+    "app_running":  1,
+    "failures":  [
+
+                 ],
+    "queue_owner":  null,
+    "queue":  [
+
+              ],
+    "deviceList":  [
+                       {
+                           "id":  "dev_a8972211d3",
+                           "host":  "USER-20260729JX",
+                           "gpu":  "NVIDIA GeForce RTX 5070 · 12227MB 显存 · 1920x1080@240Hz",
+                           "ram_mb":  31861,
+                           "payload":  null,
+                           "client":  "2026.12.09.1247",
+                           "app":  true,
+                           "age":  10
+                       },
+                       {
+                           "id":  "dev_22694b40cf",
+                           "host":  "FC-20231125WHWK",
+                           "gpu":  "NVIDIA GeForce RTX 4060 Ti · 8188MB 显存 · 1920x1080@280Hz",
+                           "ram_mb":  32577,
+                           "payload":  null,
+                           "client":  "2026.12.08.2003",
+                           "app":  false,
+                           "age":  47509
+                       },
+                       {
+                           "id":  "dev_c14904d689",
+                           "host":  "DESKTOP-MU3VSSM",
+                           "gpu":  "NVIDIA GeForce RTX 4060 Laptop GPU · 8188MB 显存 · 1920x1080@300Hz",
+                           "ram_mb":  15556,
+                           "payload":  null,
+                           "client":  "2026.12.08.2003",
+                           "app":  false,
+                           "age":  48514
+                       },
+                       {
+                           "id":  "dev_1e8e882407",
+                           "host":  "华",
+                           "gpu":  "NVIDIA GeForce RTX 4060 · 8188MB 显存 · 2560x1440@180Hz",
+                           "ram_mb":  16223,
+                           "payload":  null,
+                           "client":  "2026.12.08.2003",
+                           "app":  false,
+                           "age":  59059
+                       },
+                       {
+                           "id":  "dev_102ca7e172",
+                           "host":  "张文瑀",
+                           "gpu":  "AMD Radeon RX 7800 XT · 16368MB 显存 · 2560x1440@240Hz",
+                           "ram_mb":  32424,
+                           "payload":  null,
+                           "client":  "2026.12.08.2003",
+                           "app":  false,
+                           "age":  62721
+                       },
+                       {
+                           "id":  "dev_f26f0b9adb",
+                           "host":  "WIN-9LHGRBEED95",
+                           "gpu":  "NVIDIA GeForce RTX 3050 · 8192MB 显存 · 2560x1080@165Hz",
+                           "ram_mb":  16197,
+                           "payload":  null,
+                           "client":  "2026.12.08.2003",
+                           "app":  false,
+                           "age":  63165
+                       },
+                       {
+                           "id":  "dev_ac2dc16ac0",
+                           "host":  "DESKTOP-CMT01NM",
+                           "gpu":  "NVIDIA GeForce GTX 1650 Ti · 4096MB 显存 · 1920x1080@300Hz",
+                           "ram_mb":  8028,
+                           "payload":  null,
+                           "client":  "2026.12.07.0213",
+                           "app":  false,
+                           "age":  215373
+                       }
+                   ],
+    "issues":  [
+                   "版本落后：dev_a8972211d3  → 2026.12.09.1247",
+                   "离线 13.2 小时：dev_22694b40cf (FC-20231125WHWK)",
+                   "版本落后：dev_22694b40cf  → 2026.12.09.1247",
+                   "离线 13.5 小时：dev_c14904d689 (DESKTOP-MU3VSSM)",
+                   "版本落后：dev_c14904d689  → 2026.12.09.1247",
+                   "离线 16.4 小时：dev_1e8e882407 (华)",
+                   "版本落后：dev_1e8e882407  → 2026.12.09.1247",
+                   "离线 17.4 小时：dev_102ca7e172 (张文瑀)",
+                   "版本落后：dev_102ca7e172  → 2026.12.09.1247",
+                   "离线 17.5 小时：dev_f26f0b9adb (WIN-9LHGRBEED95)",
+                   "版本落后：dev_f26f0b9adb  → 2026.12.09.1247",
+                   "离线 59.8 小时：dev_ac2dc16ac0 (DESKTOP-CMT01NM)",
+                   "版本落后：dev_ac2dc16ac0  → 2026.12.09.1247"
+               ]
+}
