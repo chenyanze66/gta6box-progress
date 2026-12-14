@@ -1,5 +1,5 @@
 ﻿{
-    "time":  "2026-12-15T05:19:07.0909959+08:00",
+    "time":  "2026-12-15T05:19:15.8207910+08:00",
     "health":  "200",
     "latest":  "2026.12.15.0328",
     "client_latest":  "2026.12.15.0328",
@@ -28,7 +28,7 @@
                            "payload":  null,
                            "client":  "2026.12.13.1856",
                            "app":  true,
-                           "age":  7
+                           "age":  17
                        },
                        {
                            "id":  "dev_8d08f5f859",
@@ -38,7 +38,7 @@
                            "payload":  null,
                            "client":  "2026.12.13.1856",
                            "app":  false,
-                           "age":  8049
+                           "age":  8059
                        },
                        {
                            "id":  "dev_c14904d689",
@@ -48,7 +48,7 @@
                            "payload":  null,
                            "client":  "2026.12.13.1856",
                            "app":  false,
-                           "age":  13987
+                           "age":  13996
                        },
                        {
                            "id":  "dev_f26f0b9adb",
@@ -58,7 +58,7 @@
                            "payload":  null,
                            "client":  "2026.12.13.0302",
                            "app":  false,
-                           "age":  34340
+                           "age":  34349
                        },
                        {
                            "id":  "dev_22694b40cf",
@@ -68,7 +68,7 @@
                            "payload":  null,
                            "client":  "2026.12.13.0302",
                            "app":  false,
-                           "age":  49830
+                           "age":  49840
                        },
                        {
                            "id":  "dev_1e8e882407",
@@ -78,7 +78,7 @@
                            "payload":  null,
                            "client":  "2026.12.07.0808",
                            "app":  false,
-                           "age":  144558
+                           "age":  144568
                        },
                        {
                            "id":  "dev_ec1cf0bc06",
@@ -88,7 +88,7 @@
                            "payload":  null,
                            "client":  "2026.12.11.0547",
                            "app":  false,
-                           "age":  186604
+                           "age":  186614
                        },
                        {
                            "id":  "dev_088a919f5e",
@@ -98,7 +98,7 @@
                            "payload":  null,
                            "client":  "2026.12.11.0547",
                            "app":  false,
-                           "age":  237570
+                           "age":  237580
                        },
                        {
                            "id":  "dev_837fdb642c",
@@ -108,7 +108,7 @@
                            "payload":  null,
                            "client":  "2026.12.11.0547",
                            "app":  false,
-                           "age":  323230
+                           "age":  323240
                        },
                        {
                            "id":  "dev_102ca7e172",
@@ -118,7 +118,7 @@
                            "payload":  null,
                            "client":  "2026.12.09.2026",
                            "app":  false,
-                           "age":  460657
+                           "age":  460667
                        },
                        {
                            "id":  "dev_ac2dc16ac0",
@@ -128,7 +128,7 @@
                            "payload":  null,
                            "client":  "2026.12.07.0213",
                            "app":  false,
-                           "age":  701382
+                           "age":  701391
                        }
                    ],
     "issues":  [
