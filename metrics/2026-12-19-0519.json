@@ -1,0 +1,150 @@
+{
+  "time": "2026-12-19T05:19:08.674226+08:00",
+  "health": "200",
+  "latest": "2026.12.15.0328",
+  "client_latest": "2026.12.15.0328",
+  "devices": 11,
+  "updated": 1,
+  "pending": 10,
+  "coverage": 9.1,
+  "app_running": 0,
+  "failures": [],
+  "queue_owner": "dev_a8972211d3",
+  "queue": [],
+  "deviceList": [
+    {
+      "id": "dev_c14904d689",
+      "host": "DESKTOP-MU3VSSM",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU · 8188MB 显存 · 1920x1080@300Hz",
+      "ram_mb": 15556,
+      "payload": null,
+      "client": "2026.12.13.1856",
+      "app": false,
+      "age": 19943
+    },
+    {
+      "id": "dev_22694b40cf",
+      "host": "FC-20231125WHWK",
+      "gpu": "NVIDIA GeForce RTX 4060 Ti · 8188MB 显存 · 1920x1080@280Hz",
+      "ram_mb": 32577,
+      "payload": null,
+      "client": "2026.12.13.0302",
+      "app": false,
+      "age": 24475
+    },
+    {
+      "id": "dev_f26f0b9adb",
+      "host": "WIN-9LHGRBEED95",
+      "gpu": "NVIDIA GeForce RTX 3050 · 8192MB 显存 · 2560x1080@165Hz",
+      "ram_mb": 16197,
+      "payload": null,
+      "client": "2026.12.13.0302",
+      "app": false,
+      "age": 31965
+    },
+    {
+      "id": "dev_a8972211d3",
+      "host": "USER-20260729JX",
+      "gpu": "NVIDIA GeForce RTX 5070 · 12227MB 显存 · 1920x1080@240Hz",
+      "ram_mb": 31861,
+      "payload": null,
+      "client": "2026.12.15.2150",
+      "app": false,
+      "age": 102827
+    },
+    {
+      "id": "dev_8d08f5f859",
+      "host": "败家之眼",
+      "gpu": "NVIDIA GeForce RTX 5070 Ti · 16303MB 显存 · 2560x1440@240Hz",
+      "ram_mb": 31904,
+      "payload": null,
+      "client": "2026.12.13.1856",
+      "app": false,
+      "age": 110429
+    },
+    {
+      "id": "dev_1e8e882407",
+      "host": "华",
+      "gpu": "NVIDIA GeForce RTX 4060 · 8188MB 显存 · 2560x1440@180Hz",
+      "ram_mb": 16223,
+      "payload": null,
+      "client": "2026.12.07.0808",
+      "app": false,
+      "age": 490164
+    },
+    {
+      "id": "dev_ec1cf0bc06",
+      "host": "DESKTOP-CK7I4E0",
+      "gpu": "NVIDIA GeForce GTX 1050 Ti · 8151MB 显存 · 2560x1440@180Hz",
+      "ram_mb": 31831,
+      "payload": null,
+      "client": "2026.12.11.0547",
+      "app": false,
+      "age": 532210
+    },
+    {
+      "id": "dev_088a919f5e",
+      "host": "小栋的拯救者",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU · 8188MB 显存 · 2560x1600@165Hz",
+      "ram_mb": 16108,
+      "payload": null,
+      "client": "2026.12.11.0547",
+      "app": false,
+      "age": 583175
+    },
+    {
+      "id": "dev_837fdb642c",
+      "host": "ZHOUYAO",
+      "gpu": "NVIDIA GeForce RTX 5050 Laptop GPU · 8151MB 显存 · 1920x1200@165Hz",
+      "ram_mb": 15629,
+      "payload": null,
+      "client": "2026.12.11.0547",
+      "app": false,
+      "age": 668836
+    },
+    {
+      "id": "dev_102ca7e172",
+      "host": "张文瑀",
+      "gpu": "AMD Radeon RX 7800 XT · 16368MB 显存 · 2560x1440@240Hz",
+      "ram_mb": 32424,
+      "payload": null,
+      "client": "2026.12.09.2026",
+      "app": false,
+      "age": 806263
+    },
+    {
+      "id": "dev_ac2dc16ac0",
+      "host": "DESKTOP-CMT01NM",
+      "gpu": "NVIDIA GeForce GTX 1650 Ti · 4096MB 显存 · 1920x1080@300Hz",
+      "ram_mb": 8028,
+      "payload": null,
+      "client": "2026.12.07.0213",
+      "app": false,
+      "age": 1046987
+    }
+  ],
+  "issues": [
+    "离线 5.5 小时：dev_c14904d689 (DESKTOP-MU3VSSM)",
+    "版本落后：dev_c14904d689 None → 2026.12.15.0328",
+    "离线 6.8 小时：dev_22694b40cf (FC-20231125WHWK)",
+    "版本落后：dev_22694b40cf None → 2026.12.15.0328",
+    "离线 8.9 小时：dev_f26f0b9adb (WIN-9LHGRBEED95)",
+    "版本落后：dev_f26f0b9adb None → 2026.12.15.0328",
+    "离线 28.6 小时：dev_a8972211d3 (USER-20260729JX)",
+    "版本落后：dev_a8972211d3 None → 2026.12.15.0328",
+    "离线 30.7 小时：dev_8d08f5f859 (败家之眼)",
+    "版本落后：dev_8d08f5f859 None → 2026.12.15.0328",
+    "离线 136.2 小时：dev_1e8e882407 (华)",
+    "版本落后：dev_1e8e882407 None → 2026.12.15.0328",
+    "离线 147.8 小时：dev_ec1cf0bc06 (DESKTOP-CK7I4E0)",
+    "版本落后：dev_ec1cf0bc06 None → 2026.12.15.0328",
+    "离线 162.0 小时：dev_088a919f5e (小栋的拯救者)",
+    "版本落后：dev_088a919f5e None → 2026.12.15.0328",
+    "离线 185.8 小时：dev_837fdb642c (ZHOUYAO)",
+    "版本落后：dev_837fdb642c None → 2026.12.15.0328",
+    "离线 224.0 小时：dev_102ca7e172 (张文瑀)",
+    "版本落后：dev_102ca7e172 None → 2026.12.15.0328",
+    "离线 290.8 小时：dev_ac2dc16ac0 (DESKTOP-CMT01NM)",
+    "版本落后：dev_ac2dc16ac0 None → 2026.12.15.0328"
+  ]
+}
