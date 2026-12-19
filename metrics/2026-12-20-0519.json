@@ -1,0 +1,35 @@
+﻿{
+    "time":  "2026-12-20T05:19:06.8737117+08:00",
+    "health":  "000",
+    "latest":  null,
+    "client_latest":  null,
+    "devices":  null,
+    "updated":  null,
+    "pending":  null,
+    "coverage":  null,
+    "app_running":  null,
+    "failures":  null,
+    "queue_owner":  null,
+    "queue":  [
+                  {
+                      "id":  null,
+                      "ver":  null,
+                      "position":  null
+                  }
+              ],
+    "deviceList":  [
+                       {
+                           "id":  null,
+                           "host":  null,
+                           "gpu":  null,
+                           "ram_mb":  null,
+                           "payload":  null,
+                           "client":  null,
+                           "app":  null,
+                           "age":  null
+                       }
+                   ],
+    "issues":  [
+
+               ]
+}
