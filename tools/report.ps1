@@ -2,7 +2,7 @@
 $ErrorActionPreference = 'Stop'
 $files = Get-ChildItem (Join-Path $Root 'metrics') -Filter '*.json' | Sort-Object Name -Descending | Select-Object -First 30
 if (-not $files) { throw '没有指标数据，先跑 collect.ps1' }
-$all = @($files | ForEach-Object { Get-Content $_.FullName -Raw | ConvertFrom-Json })
+$all = @($files | ForEach-Object { Get-Content $_.FullName -Raw -Encoding UTF8 | ConvertFrom-Json })
 $latest = $all[0]
 $first = $all[-1]
 $daily = Get-ChildItem (Join-Path $Root 'daily') -Filter '*.md' | Sort-Object Name -Descending | Select-Object -First 3
@@ -19,7 +19,7 @@ $rows = ($latest.deviceList | ForEach-Object {
 $issueHtml = ($issues | ForEach-Object { '<li>' + $_ + '</li>' }) -join "`n"
 if (-not $issueHtml) { $issueHtml = '<li>暂无</li>' }
 
-$dailyHtml = ($daily | ForEach-Object { '<pre>' + (Get-Content $_.FullName -Raw) + '</pre>' }) -join "`n"
+$dailyHtml = ($daily | ForEach-Object { '<pre>' + (Get-Content $_.FullName -Raw -Encoding UTF8) + '</pre>' }) -join "`n"
 
 $html = @"
 <!doctype html><html lang='zh-CN'><head><meta charset='utf-8'><title>GTA6Box 进度</title>
